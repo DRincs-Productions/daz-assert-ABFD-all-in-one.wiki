@@ -1,0 +1,2 @@
+* [Love Taps For Genesis 8](https://www.renderhub.com/x3d/love-taps-for-genesis-8)
+* [FREEBIE: Rough Textures for G3F and G8F](https://www.deviantart.com/noone102000/art/FREEBIE-Rough-Textures-for-G3F-and-G8F-804353596)
