@@ -1,0 +1,6 @@
+* iG [100 Must Have](https://www.daz3d.com/ig-100-must-have-poses-for-genesis-8-females) & Useful Smart [1](https://www.daz3d.com/ig-useful-smart-props) & [2](https://www.renderosity.com/rr/mod/bcs/iv-useful-smartprops-volume-2/143633) - [Facial Expressions](/DRincs-Productions/ABFD-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Female/Morphs/i3D%20Valery/iV%20Useful%20Smart%20Props%20Volume%202) - [Props](/DRincs-Productions/ABFD-assert-posing/tree/main/data/Godin%20i3d/iG%20Useful%20Smart%20Props) - [Props](/DRincs-Productions/ABFD-assert-posing/tree/main/data/i3D%20Valery/iV%20Useful%20Smart%20Props%20Volume%202)
+* [i13 Home Time](https://www.daz3d.com/i13-home-time-poses-and-props-bundle)
+* Hearth & Home [Female](https://www.daz3d.com/hearth-home-genesis-8-female) & [Male](https://www.daz3d.com/hearth-home-for-genesis-8-male-)
+* [Good Morning Props](https://www.daz3d.com/good-morning-props-and-poses-for-victoria-8) - [Props](/DRincs-Productions/ABFD-assert-posing/tree/main/data/disordercode/Good%20Moring)
+* [College Dormitory](https://www.daz3d.com/college-dormitory-poses-for-victoria-7)
+* [A Relaxing Day in Maryland](https://www.daz3d.com/a-relaxing-day-in-maryland)

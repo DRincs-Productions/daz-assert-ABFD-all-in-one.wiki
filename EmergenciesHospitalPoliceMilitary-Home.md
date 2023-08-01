@@ -2,7 +2,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-Frontline-em
 
 ## List
 
-* [Firefighter](EmergenciesHospitalPoliceMilitary-Firefighter.md)
-* [Medical](EmergenciesHospitalPoliceMilitary-Medical.md)
-* [Police](EmergenciesHospitalPoliceMilitary-Police.md)
-* [Varius](EmergenciesHospitalPoliceMilitary-Varius.md)
+* [Firefighter](EmergenciesHospitalPoliceMilitary-Firefighter)
+* [Medical](EmergenciesHospitalPoliceMilitary-Medical)
+* [Police](EmergenciesHospitalPoliceMilitary-Police)
+* [Varius](EmergenciesHospitalPoliceMilitary-Varius)

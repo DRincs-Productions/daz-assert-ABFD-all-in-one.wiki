@@ -2,13 +2,13 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-Frontline-em
 
 ## List
 
-* [Gathered](Hair-Gathered.md)
-* [Braids](Hair-Braids.md)
-* [Long](Hair-Long.md)
-* [Male](Hair-Male.md)
-* [Ponytail](Hair-Ponytail.md)
-* [Short](Hair-Short.md)
-* [Wet](Hair-Wet.md)
+* [Gathered](Hair-Gathered)
+* [Braids](Hair-Braids)
+* [Long](Hair-Long)
+* [Male](Hair-Male)
+* [Ponytail](Hair-Ponytail)
+* [Short](Hair-Short)
+* [Wet](Hair-Wet)
 
 ## Top seller
 

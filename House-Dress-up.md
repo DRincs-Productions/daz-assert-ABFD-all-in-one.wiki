@@ -1,0 +1,3 @@
+* Everyday 2 Daily Poses and Clothes [Vol.1](https://www.daz3d.com/everyday-2-daily-poses-and-clothes-vol1-for-genesis-8-females), [Vol.2](https://www.daz3d.com/everyday-2-daily-poses-and-clothes-vol2-for-genesis-8-females) & [Vol.3](https://www.daz3d.com/everyday-2-daily-poses-and-clothes-vol3-for-genesis-8-females)
+* [Everyday 2](https://f95zone.to/threads/everyday-2-for-genesis-8-female-s-and-morphs-for-everyday-2.41754/) - [Undress](https://www.daz3d.com/everyday-2-undress-poses-and-clothes-for-genesis-8-females) & [Get Dressed](https://www.daz3d.com/everyday-2-get-dressed-poses-and-clothes-for-genesis-8-females)
+
