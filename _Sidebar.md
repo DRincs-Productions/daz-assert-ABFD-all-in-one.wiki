@@ -7,6 +7,8 @@
 * [Pose](Pose-Home)
 * [Props](Props-Home)
 * [Sexual](Sexual-Home)
+* [Weapons](Weapons-Home)
+* [Vehicles](Vehicles-Home)
 
 ### Scene
 
