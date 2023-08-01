@@ -1,0 +1,2 @@
+* [Formal MEGA Wardrobe for Genesis 8 Female(s)](https://www.daz3d.com/formal-mega-wardrobe-for-genesis-8-females)
+* [dForce MI Two-Piece Business Suit for Genesis 8 and 8.1 Males](https://www.daz3d.com/dforce-mi-two-piece-business-suit-for-genesis-8-and-81-males) - [Texture](https://www.daz3d.com/dforce-mi-two-piece-business-suit-texture-add-on)

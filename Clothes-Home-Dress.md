@@ -1,0 +1,8 @@
+* [Shoulder Free Dress for Genesis 8 Females](https://www.renderosity.com/rr/mod/bcs/shoulder-free-dress-for-genesis-8-females/122801)
+* [dForce Ninties Nostalgia Wardrobe for Genesis 8 Females](https://www.daz3d.com/dforce-ninties-nostalgia-wardrobe-for-genesis-8-females)
+* [Easygoing Outfit](https://www.daz3d.com/easygoing-outfit-for-genesis-8-females)
+* [dForce Kitchen Lingerie](https://www.renderosity.com/rr/mod/bcs/dforce-kitchen-lingerie/139798) & [Sveva](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=140024)
+* [dForce Midday Outfit for Genesis 8 Female(s)](https://www.daz3d.com/dforce-midday-outfit-for-genesis-8-females)
+* [T-shirt](https://www.renderosity.com/rr/mod/bcs/t-shirt-for-genesis-8-female-s-/124310) & [Textures](https://www.renderosity.com/rr/mod/bcs/7th-ave-t-shirt-for-genesis-8-females/124504)
+* [Cardigan Outfit](https://www.daz3d.com/cardigan-outfit-for-genesis-8-female-s)
+* [dForce Butcher Pete Outfit for Genesis 8 Males](https://www.daz3d.com/dforce-butcher-pete-outfit-for-genesis-8-males)

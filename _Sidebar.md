@@ -15,3 +15,4 @@
 * [Character Tool](CharacterTool-Home)
 * [Character ABFD](CharacterABFD-Home)
 * [Character Famous](CharacterFamous-Home)
+* [Clothes](Clothes-Home)

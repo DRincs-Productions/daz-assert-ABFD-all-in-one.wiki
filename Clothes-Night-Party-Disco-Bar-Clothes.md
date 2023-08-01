@@ -1,0 +1,2 @@
+* [dForce Gina Outfit for Genesis 8.1 Females](https://www.daz3d.com/dforce-gina-outfit-for-genesis-81-females)
+* [dForce Stand Out Dress for Genesis 8 and 8.1 Female](https://www.renderosity.com/marketplace/products/154889/dforce-stand-out-dress-for-genesis-8-and-8-1-female) - [Texture](https://www.renderosity.com/marketplace/products/154914/heatwave-for-stand-out-dress-for-genesis-8-and-8-1f)

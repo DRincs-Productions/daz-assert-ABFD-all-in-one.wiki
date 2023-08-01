@@ -1,0 +1,2 @@
+* [MEGA Wardrobe 1](https://www.daz3d.com/genesis-8-female-mega-wardrobe) & [MEGA Wardrobe 2](https://www.daz3d.com/mega-wardrobe-2-for-genesis-8-females)
+* [dForce Casual Closet](https://www.daz3d.com/dforce-casual-closet-for-genesis-8-females) & [ShanasSoulmate](https://www.daz3d.com/fundamental-textures-for-oot-casual-closet)
