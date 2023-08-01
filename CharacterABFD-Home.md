@@ -2,20 +2,20 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 
 ## List
 
-* [Generic](Character-Generic)
+* [Generic](CharacterABFD-Generic)
 
 ### Female
 
-* [Normal](Character-Female)
-* [Milf](Character-Female-Milf)
-* [Teen](Character-Female-Teen)
-* [Cartoon](Character-Female-Cartoon)
+* [Normal](CharacterABFD-Female)
+* [Milf](CharacterABFD-Female-Milf)
+* [Teen](CharacterABFD-Female-Teen)
+* [Cartoon](CharacCharacterABFDter-Female-Cartoon)
 
 ### Male
 
-* [Normal](Character-Male)
-* [Mature](Character-Male-Mature)
-* [Teen](Character-Male-Teen)
+* [Normal](CharacterABFD-Male)
+* [Mature](CharacterABFD-Male-Mature)
+* [Teen](CharacterABFD-Male-Teen)
 
 ## Top seller
 
