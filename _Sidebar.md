@@ -4,8 +4,8 @@
 
 ### Posing and Props
 
-* [Pose](Pose_Home)
+* [Pose](Pose-Home)
 
 ### Scene
 
-* [Beach Pool](Beach_Pool_Home)
+* [Beach Pool](BeachPool-Home)

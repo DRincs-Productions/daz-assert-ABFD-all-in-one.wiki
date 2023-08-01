@@ -2,10 +2,10 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-pose-posing>
 
 ## List
 
-* [Pose](Pose_Pose)
-* [Pose_Personality](Pose_Personality)
-* [Expressions](Pose_Expressions)
-* [Script](Pose_Script)
+* [Pose](Pose-Pose)
+* [Pose_Personality](Pose-Personality)
+* [Expressions](Pose-Expressions)
+* [Script](Pose-Script)
 
 ## Top seller Pose
 
