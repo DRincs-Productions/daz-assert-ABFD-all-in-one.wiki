@@ -5,6 +5,7 @@
 ### Posing and Props
 
 * [Pose](Pose-Home)
+* [Props](Props-Home)
 
 ### Scene
 
