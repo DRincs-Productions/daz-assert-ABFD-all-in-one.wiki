@@ -1,0 +1,2 @@
+* [2021-09 Hair for Genesis 8 and 8.1 Females](https://www.daz3d.com/2021-09-hair-for-genesis-8-and-81-females)
+* [2021-01 Hair for Genesis 8 Females](https://www.daz3d.com/2021-01-hair-for-genesis-8-females) & [Textures](https://www.daz3d.com/2021-01-hair-textures)

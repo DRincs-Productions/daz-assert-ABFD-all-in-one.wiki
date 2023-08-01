@@ -1,0 +1,7 @@
+* [Janet Hair for Genesis 3 and 8 Females](https://www.renderosity.com/rr/mod/bcs/janet-hair-for-genesis-3-and-8-females/136964)
+* [Ellisea Hair for Genesis 3 & 8 Female(s)](https://www.daz3d.com/ellisea-hair-for-genesis-3--8-females)
+* [Haydina Hair for Genesis 8 Female(s)](https://www.daz3d.com/haydina-hair-for-genesis-8-females)
+* [Jessie Hair for Genesis 3 and 8 Female(s) ](https://www.daz3d.com/jessie-hair-for-genesis-3-and-8-females)
+* Shaved Hair V2 for Genesis 8.1 [Females](https://www.daz3d.com/shaved-hair-v2-for-genesis-81-females) & [males](https://www.daz3d.com/shaved-hair-v2-for-genesis-81-males)
+* [Biscuits Kit Hair with dForce for Genesis 8 Female](https://www.daz3d.com/biscuits-kit-hair-with-dforce-for-genesis-8-female)
+* [Janey Hair for Genesis 8 and 8.1 Female](https://www.daz3d.com/janey-hair-for-genesis-8-and-81-female)

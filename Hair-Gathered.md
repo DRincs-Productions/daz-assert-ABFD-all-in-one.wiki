@@ -1,0 +1,1 @@
+* [Everyday Updo Hair and OOT Hairblending 2.0](https://www.daz3d.com/everyday-updo-hair-and-oot-hairblending-2-0-for-genesis-3-female-s) & [Texture](https://www.daz3d.com/everyday-updo-hair-and-oot-hairblending-2-0-texture-xpansion)

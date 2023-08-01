@@ -17,3 +17,4 @@
 * [Character ABFD](CharacterABFD-Home)
 * [Character Famous](CharacterFamous-Home)
 * [Clothes](Clothes-Home)
+* [Hair](Hair-Home)
