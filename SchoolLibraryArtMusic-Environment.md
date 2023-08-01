@@ -6,13 +6,12 @@
 - [i13 Classroom Bundle](https://www.daz3d.com/i13-classroom-bundle)
 - [FG Shipping Center](https://www.daz3d.com/fg-shipping-center)
 
-
 ## Gymnasium
 
 - [Gymnasium](https://www.daz3d.com/gymnasium) & [High School Prom Props](https://www.daz3d.com/high-school-prom-props)
 
-
 ### Locker
+
 - [Locker Room Bundle](https://www.daz3d.com/locker-room-bundle)
 
 ## Bathroom School
@@ -25,10 +24,11 @@
 
 ## Science
 
-* [Science Class](https://www.daz3d.com/science-class-bundle)
-* [Biogen Laboratory](https://www.daz3d.com/biogen-laboratory) 
+- [Science Class](https://www.daz3d.com/science-class-bundle)
+- [Biogen Laboratory](https://www.daz3d.com/biogen-laboratory)
 
 ## Art
-* [FG Painting Studio](https://www.daz3d.com/fg-painting-studio)
-* [Hobby Props Art Supplies](https://www.daz3d.com/hobby-props-art-supplies)
-* [Z Artist's Muse Environment and Poses](https://www.daz3d.com/z-artists-muse-environment-and-poses)
+
+- [FG Painting Studio](https://www.daz3d.com/fg-painting-studio)
+- [Hobby Props Art Supplies](https://www.daz3d.com/hobby-props-art-supplies)
+- [Z Artist's Muse Environment and Poses](https://www.daz3d.com/z-artists-muse-environment-and-poses)
