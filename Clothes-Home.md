@@ -1,4 +1,4 @@
-This is a wiki of <https://github.com/DRincs-Productions/daz-assert-genesis-8-9-component-morphs>
+This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 
 ## List
 
