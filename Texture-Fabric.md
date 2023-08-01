@@ -1,0 +1,7 @@
+* [Unicorn](https://www.daz3d.com/unicorn-iray-knit-shaders)
+* [Sweater Shaders Merchant](https://www.daz3d.com/sweater-shaders-merchant-resources)
+* [Gingham and Stripes](https://www.daz3d.com/gingham-and-stripes-iray-shaders)
+* [Ultra Shaders Business](https://www.daz3d.com/ultra-shaders-business-class-fabric-shaders)
+* [Useful Fabric](https://www.daz3d.com/useful-fabric-iray-shaders)
+* [MMX Nylon and Fishnet Shaders for Iray](https://www.daz3d.com/mmx-nylon-and-fishnet-shaders-for-iray)
+* [Fabric Factory](https://www.daz3d.com/fabric-factory-realistic-texturing-iray-shader-presets)

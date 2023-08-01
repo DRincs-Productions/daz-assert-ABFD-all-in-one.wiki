@@ -1,0 +1,3 @@
+- [PTF Interior Design](https://www.daz3d.com/ptf-interior-design-shader-kit)
+- [Decorator Kit](https://www.daz3d.com/decorator-kit-neutral-shader-presets-for-iray)
+- [Homestyle 2 Iray Shaders](https://www.daz3d.com/homestyle-2-iray-shaders)

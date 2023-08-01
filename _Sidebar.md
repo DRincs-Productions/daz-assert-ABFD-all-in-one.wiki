@@ -26,3 +26,4 @@
 * [Character Famous](CharacterFamous-Home)
 * [Clothes](Clothes-Home)
 * [Hair](Hair-Home)
+* [Texture](Texture-Home)

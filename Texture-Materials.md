@@ -1,0 +1,5 @@
+* [Iray BrickWorx](https://www.daz3d.com/iray-brickworx)
+* [Iray WoodWorx Shaders](https://www.daz3d.com/iray-woodworx-shaders)
+* [GlassFX](https://www.daz3d.com/glassfx--iray-shaders)
+* [Laminated Wood Floors](https://www.daz3d.com/laminated-wood-floors-iray-shaders)
+* [MMX Various Metal](https://www.daz3d.com/mmx-various-metal-shaders-for-iray)
