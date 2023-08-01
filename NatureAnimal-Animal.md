@@ -1,0 +1,2 @@
+* [Storybook Beaver](https://www.daz3d.com/storybook-beaver-for-genesis-81-males) 
+* [Teddy Bear](https://www.daz3d.com/teddy-bear-for-genesis-8-male) - [Texture](https://www.daz3d.com/ptf-teddy-cute-and-creepy-texture-pack) 
