@@ -1,3 +1,4 @@
+* [Zero Pose](https://www.daz3d.com/zero-pose-utility-presets-for-genesis-8-and-81)
 * [Z Feeling Unwell](https://www.daz3d.com/z-feeling-unwell-pose-mega-set)
 * [Z Style Icons Body Shapes](https://www.daz3d.com/z-style-icons-body-shapes-and-poses-mega-set-for-genesis-8-female)
 
@@ -14,7 +15,7 @@
 * [Z My Short Girlfriend](https://www.daz3d.com/z-my-short-girlfriend-shape-presets-and-poses-for-genesis-8) - [Shape](/DRincs-Productions/daz-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Female/Morphs/Zeddicuss/Z%20My%20Short%20Girlfriend)
 * [Simply Standing](https://www.daz3d.com/simply-standing-poses-for-genesis-8-male)
 * [Z Boys Will Be Boys](https://www.daz3d.com/z-boys-will-be-boys--poses-partials-and-expressions-for-genesis-3-and-8-male) - [Facial Expressions](/DRincs-Productions/daz-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Male/Morphs/Zeddicuss/Z%20Boys%20Will%20Be%20Boys)
-* [Z Teen Life Pose ](https://www.daz3d.com/z-teen-life-pose-mega-set-for-genesis-8-and-81-male-and-female)
+* [Z Teen Life Pose](https://www.daz3d.com/z-teen-life-pose-mega-set-for-genesis-8-and-81-male-and-female)
 
 ## Milf Dad
 
@@ -71,10 +72,8 @@
 * [Z Utility Series : Greetings](https://www.daz3d.com/z-utility-series-greetings-poses-and-partials-for-genesis-3-8)
 * [Standing Conversation](http://www.daz3d.com/standing-conversation-poses-for-genesis-8) & [2](https://www.daz3d.com/standing-conversation-poses-2-for-genesis-8-and-81)
 * [Z Conversation and Disagreement](https://www.daz3d.com/z-conversation-and-disagreement-pose-mega-set-for-genesis-8-and-81)
-* [Z Greeting Poses](https://www.daz3d.com/z-greeting-poses-for-genesis-3-and-8) 
+* [Z Greeting Poses](https://www.daz3d.com/z-greeting-poses-for-genesis-3-and-8)
 * [Z Ultimate Conversation for Genesis 8 Female and Genesis 9](https://www.daz3d.com/z-ultimate-conversation-for-genesis-8-female-and-genesis-9)
-
-
 
 # Couple Love Romance
 
@@ -94,7 +93,6 @@
 * [Z Movie Love Couple](https://www.daz3d.com/z-movie-love-couple-poses-for-genesis-3-and-8)
 * [Z Love and Intimacy Couple](https://www.daz3d.com/z-love-and-intimacy-couple-poses-for-genesis-8-and-81)
 * [Z The Power of The Kiss Romantic](https://www.daz3d.com/z-the-power-of-the-kiss-romantic-poses-for-genesis-3-and-8)
-
 
 # Hot Flirt DM
 
@@ -127,7 +125,7 @@
 * [IM Comforting](https://www.daz3d.com/im-comforting-pose-collection)
 * [IGD Emotive Series](https://www.daz3d.com/igd-emotive-series-laughing-poses-for-genesis-8)
 * [Dramatic Together Poses for Genesis 8](https://www.daz3d.com/dramatic-together-poses-for-genesis-8)
-* [Rosemill Moor The Wait Poses for Genesis 8 ](https://www.daz3d.com/rosemill-moor-the-wait-poses-for-genesis-8)
+* [Rosemill Moor The Wait Poses for Genesis 8](https://www.daz3d.com/rosemill-moor-the-wait-poses-for-genesis-8)
 * [STZ Melancholy](https://www.renderosity.com/rr/mod/bcs/index.php?ViewProduct=127712) & [2](https://www.renderosity.com/rr/mod/bcs/?ViewProduct=142185)
 * [Z Negative Emotions Utility](https://www.daz3d.com/z-negative-emotions-utility-pose-collection-for-genesis-8-and-81)
 
