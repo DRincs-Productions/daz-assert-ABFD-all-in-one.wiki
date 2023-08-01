@@ -1,0 +1,8 @@
+* [Victoria 7 for Victoria 8](https://www.daz3d.com/victoria-7-for-victoria-8)
+* [Victoria 8](https://www.daz3d.com/victoria-8) [HD](https://www.daz3d.com/victoria-8-hd-add-on)
+* [Victoria 8.1](https://www.daz3d.com/victoria-8-1) [HD](https://www.daz3d.com/victoria-8-1-add-on)
+* [Victoria 9 HD](https://www.daz3d.com/victoria-9-hd)
+* [Michael 7 for Michael 8](https://www.daz3d.com/michael-7-for-michael-8)
+* [Michael 8](https://www.daz3d.com/michael-8) [HD](https://www.daz3d.com/michael-8-hd-add-on)
+* [Michael 8.1](https://www.daz3d.com/michael-8-1) [HD](https://www.daz3d.com/michael-8-1-add-on)
+* [Michael 9 HD](https://www.daz3d.com/michael-9-hd)
