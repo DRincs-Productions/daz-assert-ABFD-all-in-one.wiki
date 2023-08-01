@@ -1,2 +1,3 @@
-_**Posing and Props:**_
+### Posing and Props
+* [Home](Home)
 * [Pose](Home_Pose)
