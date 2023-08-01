@@ -1,0 +1,7 @@
+* [Japanese Neat Classroom](https://www.daz3d.com/japanese-neat-classroom-poses-and-add-on-for-genesis-8-female) - [Props](https://github.com/DRincs-Productions/daz-assert-school/tree/main/data/mossberg/Japanese%20Neat%20Classroom%20Pose%20and%20Add%20on)
+* [Strict Teacher - BUNDLE](https://www.renderosity.com/rr/mod/bcs/strict-teacher---bundle/128864) - [Clotes](https://github.com/DRincs-Productions/daz-assert-school/tree/main/data/powerage/StrictTeacherG8F)
+* [Z Fun Classroom](https://www.renderosity.com/rr/mod/bcs/z-fun-classroom---daz-studio/124244/)
+* [School Girl Poses](https://www.daz3d.com/school-girl-poses-for-genesis-8-females) - [Props](https://github.com/DRincs-Productions/daz-assert-school/tree/main/data/disordercode/School%20Girl)
+* [Z Teacher's Props](https://www.daz3d.com/z-teachers-props-and-poses-collection-for-genesis-8-and-81)
+* [Z My Favorite](https://www.daz3d.com/z-my-favorite-book-prop-and-pose-mega-set)
+* [The Good Student](https://www.daz3d.com/the-good-student-poses-sign-language-and-expressions-for-genesis-8-female)

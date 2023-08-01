@@ -10,6 +10,7 @@
 ### Scene
 
 * [House](House-Home)
+* [School Library Art Music](SchoolLibraryArtMusic-Home)
 * [Office](Office-Home)
 * [Restaurants Bars Nightclub](RestaurantsBarsNightclub-Home)
 * [Beach Pool](BeachPool-Home)
