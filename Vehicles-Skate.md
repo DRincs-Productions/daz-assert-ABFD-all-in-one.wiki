@@ -1,0 +1,11 @@
+
+* [Sk8r](https://www.renderosity.com/rr/mod/bcs/sk8r-grl-for-genesis-8-females/145790)
+* [Skateboard and Poses](https://www.daz3d.com/skateboard-and-poses-for-genesis-8-female-and-teen-josie-7-and-8)
+* [STZ Sk8er girl](https://www.renderosity.com/rr/mod/bcs/stz-sk8er-girl/128161)
+* [Urban Skateboard](https://www.daz3d.com/urban-skateboard)
+* [Urban Skatepark](https://www.daz3d.com/urban-skatepark)
+* [Z Skaters](https://www.daz3d.com/z-skaters-prop-and-poses-for-genesis-8-male-s-and-female-s)
+* [dForce Skate Punk](https://www.daz3d.com/dforce-skate-punk-with-skateboard-for-genesis-8-females)
+* [The Skatepark](https://www.daz3d.com/the-skatepark)
+* [AJC Pro Skate](https://www.daz3d.com/ajc-pro-skate-poses-and-props-for-genesis-8-and-81-females)
+* [AJC Pro Skate Poses and Props](https://www.daz3d.com/ajc-pro-skate-poses-and-props-for-genesis-8-and-81-females)
