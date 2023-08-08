@@ -2,7 +2,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-home-house-b
 
 ## List
 
-* [Bathroom Make up](House-Bathroom-Make-up)
+* [Bathroom Shower Make up](House-Bathroom-Make-up)
 * [Bedroom Sleep](House-Bedroom-Sleep)
 * [Dress up](House-Dress-up)
 * [Environment](House-Environment)
