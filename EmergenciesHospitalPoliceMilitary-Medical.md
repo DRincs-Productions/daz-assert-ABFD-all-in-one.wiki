@@ -1,7 +1,7 @@
 ## Environment 
 
 * [TS Hospital Corridor ](https://www.daz3d.com/ts-hospital-corridor)
-* [Medical Center Waiting Room](https://www.daz3d.com/medical-center-waiting-room)
+* [Medical Center Waiting Room](https://www.daz3d.com/medical-center-waiting-room) (To move in Office)
 * [Tesla ICU Room](https://www.daz3d.com/tesla-icu-room)
 * [Operation Theater](https://www.daz3d.com/operation-theater)
 * [Emergency Room Props](https://www.daz3d.com/emergency-room-props) 
