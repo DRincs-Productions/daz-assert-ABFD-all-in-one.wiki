@@ -8,3 +8,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-office>
 * [Food Drink](Props-Food-Drink)
 * [Alcol Smoking Drugs](Props-Drinking-Smoking-Drugs)
 * [Cleaning](Props-Cleaning)
+* [Book Magazine](Props-Book-Magazine)
