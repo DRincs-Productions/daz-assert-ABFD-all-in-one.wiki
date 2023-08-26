@@ -1,8 +1,8 @@
 # Props Technology
 
-- [Z Modern Gadgets](https://www.daz3d.com/z-modern-gadgets-props-and-poses-for-genesis-8)
-- [Z My Favourite Gadgets](https://www.daz3d.com/z-my-favourite-gadgets--props-and-poses-for-genesis-8)
-- [Prison Security Pack](https://www.daz3d.com/prison-security-pack)
+* [Z Modern Gadgets](https://www.daz3d.com/z-modern-gadgets-props-and-poses-for-genesis-8)
+* [Z My Favourite Gadgets](https://www.daz3d.com/z-my-favourite-gadgets--props-and-poses-for-genesis-8)
+* [Prison Security Pack](https://www.daz3d.com/prison-security-pack)
 * [FG Electronics](https://www.daz3d.com/fg-electronics)
 ## TV
 
