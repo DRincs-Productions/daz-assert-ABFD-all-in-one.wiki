@@ -2,8 +2,9 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-animals-natu
 
 ## List
 
-* [Fish](NatureAnimal-Fish)
 * [Animal](NatureAnimal-Animal)
+* [Dog](NatureAnimal-Dog)
+* [Fish](NatureAnimal-Fish)
 
 ## Top Sellers
 
