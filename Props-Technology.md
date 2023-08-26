@@ -22,6 +22,5 @@
 - [Z My Smartphone Mega](https://www.daz3d.com/z-my-smartphone-mega-set-for-genesis-8-and-81)
 
 ## Headset
-- (da rimuovere) [dForce Smart Phone](https://3dpixelstudios.com/?download=dforce-smart-phone-for-genesis-8-female)
 * [Headset for Genesis 8](https://www.daz3d.com/headset-for-genesis-8)
 * [QX Amelia for Eva 8](https://www.daz3d.com/qx-amelia-for-eva-8)
