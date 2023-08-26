@@ -21,6 +21,7 @@
 * [Emergencies Hospital Police Military](EmergenciesHospitalPoliceMilitary-Home)
 * [Nature Animal](NatureAnimal-Home)
 * [Urban Environment](UrbanEnvironment-Home)
+* [Vintage](Vintage-Home)
 
 ### Models
 
