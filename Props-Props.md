@@ -1,3 +1,4 @@
+# Props
 * [Make Me Teen](https://www.daz3d.com/make-me-teen-for-genesis-8-females)
 * [Postal Props](https://www.daz3d.com/postal-props)
 * [Artist Spray Paint](https://www.daz3d.com/artist-spray-paint-set)
@@ -10,3 +11,4 @@
 * [SPY KIT](https://www.daz3d.com/spy-kit-for-genesis-8-males-and-females)
 <https://www.daz3d.com/z-fix-it-tool-kit-and-poses-for-genesis-3-and-8>
 * [BigTour Luggage](https://www.daz3d.com/bigtour-luggage-for-genesis-8-and-81-females)
+* [Suitcase Collection Vol I](https://www.daz3d.com/suitcase-collection-vol-i)
