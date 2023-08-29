@@ -11,10 +11,10 @@ bash
 sudo apt-get install git
 ```
 
-Login
-github istruction: <https://docs.github.com/en/enterprise-cloud@latest/github-cli/github-cli/quickstart>
-Install [GitHub CLI](https://github.com/cli/cli#installation):
-windows:
+### Login
+github istruction: <https://docs.github.com/en/enterprise-cloud@latest/github-cli/github-cli/quickstart>         
+Install [GitHub CLI](https://github.com/cli/cli#installation):               
+#### windows:
 
 ```shell
 winget install --id GitHub.cli
@@ -22,21 +22,21 @@ winget install --id GitHub.cli
 gh auth login
 ```
 
-linux:
+#### linux:
 
 ```shell
 sudo apt install gh -y
 gh auth login
 ```
 
-mac:
+#### mac:
 
 ```shell
 brew install gh
 gh auth login
 ```
 
-Download
+### Download
 
 ```shell
 # Download the parent project (a few MB)
