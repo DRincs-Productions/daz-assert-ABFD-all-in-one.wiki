@@ -179,9 +179,9 @@
 
 # Stealth Spy Ninja Seek
 
-* [SpyStuff](https://www.daz3d.com/spystuff-props-and-poses-for-genesis-8)
-* [Z Man of the Hour](https://www.daz3d.com/z-man-of-the-hour-poses-and-expressions-for-jonathan-8) - [Facial Expressions](/DRincs-Productions/daz-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Male/Morphs/Zeddicuss/Z%20Man%20of%20the%20Hour)
-* [Z Utility Hiding and Lurking](https://www.daz3d.com/z-utility-hiding-and-lurking-poses-and-partials-for-genesis-3-and-8)
+* [SpyStuff](https://www.daz3d.com/spystuff-props-and-poses-for-genesis-8) (to move into police)
+* [Z Man of the Hour](https://www.daz3d.com/z-man-of-the-hour-poses-and-expressions-for-jonathan-8) - [Facial Expressions](/DRincs-Productions/daz-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Male/Morphs/Zeddicuss/Z%20Man%20of%20the%20Hour) (to move into police and remove expression)
+* [Z Utility Hiding and Lurking](https://www.daz3d.com/z-utility-hiding-and-lurking-poses-and-partials-for-genesis-3-and-8) (to move)
 * [Z All About Action Shape](https://www.daz3d.com/z-all-about-action-shape-and-pose-mega-set)
 * [Z Hide and Seek](https://www.daz3d.com/z-hide-and-seek-pose-mega-set)
 
