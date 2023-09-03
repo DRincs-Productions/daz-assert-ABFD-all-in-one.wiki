@@ -3,6 +3,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 
 ## List
 
+* [Accessory](Clothes-Accessory)
 * [Formal](Clothes-Formal)
 * [Home Dress](Clothes-Home-Dress)
 * [Intimates](Clothes-Intimates)
