@@ -7,3 +7,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-school-cheer
 * [Music](SchoolLibraryArtMusic-Music)
 * [Pose](SchoolLibraryArtMusic-Pose)
 * [Props](SchoolLibraryArtMusic-Props)
+* [Vehicles](SchoolLibraryArtMusic-Vehicles)
