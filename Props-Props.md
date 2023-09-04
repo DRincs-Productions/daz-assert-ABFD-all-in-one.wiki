@@ -12,3 +12,4 @@
 <https://www.daz3d.com/z-fix-it-tool-kit-and-poses-for-genesis-3-and-8>
 * [BigTour Luggage](https://www.daz3d.com/bigtour-luggage-for-genesis-8-and-81-females)
 * [Suitcase Collection Vol I](https://www.daz3d.com/suitcase-collection-vol-i)
+* [Travel Baggage](https://www.daz3d.com/travel-baggage)
