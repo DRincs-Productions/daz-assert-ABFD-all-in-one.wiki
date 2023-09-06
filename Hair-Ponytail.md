@@ -1,1 +1,2 @@
 * [Linda Ponytail Hair](https://www.daz3d.com/linda-ponytail-hair-for-genesis-3-and-8-female-s) - [Texture](https://www.daz3d.com/oot-hairblending-2-0-texture-xpansion-for-linda-ponytail-hair)
+* [Dark Ponytail Hair for Genesis 3 and 8 Female](https://www.renderosity.com/marketplace/products/139681/dark-ponytail-hair-for-genesis-3-and-8-female)
