@@ -15,6 +15,7 @@
 * Piercing Collection [Female](https://www.daz3d.com/piercing-collection-for-genesis-8-female-s) & [Male](https://www.daz3d.com/piercing-collection-for-genesis-8-male-s)
 * Alternative Piercing [Female](https://www.daz3d.com/alternative-piercing-pack-for-genesis-8-female) & [Male](https://www.daz3d.com/alternative-piercing-pack-for-genesis-8-male)
 * Gauged Ears for [Genesis 8 Male](https://www.daz3d.com/gauged-ears-for-genesis-8-male-s)
+* Vario Piercing for Genesis 8.1 [Female](https://www.daz3d.com/vario-piercings-for-genesis-81-female) & [Male](https://www.daz3d.com/vario-piercing-for-genesis-81-male)
 
 ## Jewelry
 
