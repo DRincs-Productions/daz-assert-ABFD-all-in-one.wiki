@@ -156,6 +156,7 @@
 * [Z Twins – Couple Poses](https://www.daz3d.com/z-twins--couple-poses-for-genesis-8-and-81)
 * [Best Friends Forever](https://render-state.to/post/best-friends-forever-poses-for-genesis-3-females/)
 * [Group Photo Time Poses for Genesis 8](https://www.daz3d.com/group-photo-time-poses-for-genesis-8)
+* [My Friend – Poses and Expressions for Genesis 8](https://www.daz3d.com/my-friend--poses-and-expressions-for-genesis-8)
 
 
 # Sitting kneeling squatting Bending Leaning
