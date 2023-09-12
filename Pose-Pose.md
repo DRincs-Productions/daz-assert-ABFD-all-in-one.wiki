@@ -46,6 +46,7 @@
 * [Z Utility Hold and Carry](https://www.daz3d.com/z-utility-hold-and-carry-pose-mega-set)
 * [Z Catch Me If You Can](https://www.daz3d.com/z-catch-me-if-you-can-couple-poses-for-genesis-3-and-8)
 * [Z Push Pull and Carry](https://www.daz3d.com/z-push-pull-and-carry-utility-poses-for-genesis-3-and-8)
+* [Z Pick Me Up Couple](https://www.daz3d.com/z-pick-me-up-couple-poses-for-genesis-3-and-8)
 
 # Composition
 
@@ -148,7 +149,6 @@
 * [Z Beautiful Romance](https://www.daz3d.com/z-beautiful-romance-couple-poses-for-genesis-3-and-8)
 * [Z Besties](https://www.renderosity.com/rr/mod/bcs/z-besties---poses-for-genesis-3-female-victoria-7/116319)
 * [Z BFF Forever](https://www.renderosity.com/rr/mod/bcs/z-bff-forever---poses-for-genesis-3-female-and-victoria-7/119812)
-* [Z Pick Me Up Couple](https://www.daz3d.com/z-pick-me-up-couple-poses-for-genesis-3-and-8)
 * [Z Triple Threat](https://www.daz3d.com/z-triple-threat--poses-for-genesis-3-and-8-female)
 * [Z Friendship](https://www.daz3d.com/z-friendship-poses-for-genesis-8-female-and-victoria-8)
 * [Z Sisters](https://www.daz3d.com/z-sisters-poses-for-genesis-3-female-and-victoria-7)
