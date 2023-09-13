@@ -9,3 +9,4 @@
 * [Summer Time Outfit for Genesis 3 and Genesis 8 Male(s)](https://www.daz3d.com/summer-time-outfit-for-genesis-3-and-genesis-8-male-s)
 * [dForce Nelson Clothing for Genesis 8 Males](https://www.daz3d.com/dforce-nelson-clothing-for-genesis-8-males)
 * [Kahuna for Genesis 8.1 Males](https://www.daz3d.com/kahuna-for-genesis-81-males)
+* [MI Henley Casual Outfit for Genesis 8 and 8.1 Males](https://www.daz3d.com/mi-henley-casual-outfit-for-genesis-8-and-81-males) - [Texture](https://www.daz3d.com/mi-henley-casual-outfit-texture-add-on)
