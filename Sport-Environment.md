@@ -7,12 +7,8 @@
 ## Locker
 
 - [Locker Room](https://www.daz3d.com/locker-room)
-
-
-https://www.daz3d.com/z-shower-and-lavatory-environment
-
-
-https://www.daz3d.com/z-changing-room-environment
+* [Z Shower and Lavatory Environment](https://www.daz3d.com/z-shower-and-lavatory-environment)
+* [Z Changing Room Environment](https://www.daz3d.com/z-changing-room-environment)
 
 # Props
 - [Grunge Gym](https://www.daz3d.com/grunge-gym-props)
