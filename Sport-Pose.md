@@ -9,3 +9,4 @@
 ## Expression
 
 - [Z Working Hard](https://www.daz3d.com/z-working-hard-dialable-and-one-click-expressions)
+- [Z Faces Of Battle Morph](https://www.daz3d.com/z-faces-of-battle-dialable-and-one-click-expressions-for-genesis-3-and-8) - [Expression](https://github.com/DRincs-Productions/daz-assert-sport/tree/main/People/Genesis%208/Expressions/Fight/Z%20Faces%20Of%20Battle)
