@@ -24,5 +24,5 @@
 
 * [dForce Tigress](https://www.daz3d.com/dforce-tigress-outfit-for-genesis-8-female)
 * [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
-- [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
+* [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females) (To Move)
 * [dForce Karate Gi](https://www.daz3d.com/dforce-karate-gi-for-genesis-8) (To Move)
