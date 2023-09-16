@@ -16,7 +16,6 @@
 - [dForce Homebody](https://www.daz3d.com/dforce-homebody-for-genesis-8-females)
 - [DM's FIT](https://www.daz3d.com/dm-s-fit-n-sexy-outfit) & [Textures](https://www.daz3d.com/dm-s-fit-n-sexy-outfit-textures)
 - [AJC Workout Style](https://www.daz3d.com/ajc-workout-style-outfit-and-dumbbells-for-genesis-8-females)
-- [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
 * [Recreational for Genesis 8 Females](https://www.renderosity.com/marketplace/products/122271/recreational-for-genesis-8-females)
 * [Gym Wear Outfit for Genesis 8 Female(s)](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-female-s) 
 * [Active Lingerie](https://www.daz3d.com/active-lingerie-for-genesis-8-female-s) - [Texture](https://www.daz3d.com/active-lingerie-performance-textures)
@@ -25,4 +24,5 @@
 
 * [dForce Tigress](https://www.daz3d.com/dforce-tigress-outfit-for-genesis-8-female)
 * [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
+- [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
 * [dForce Karate Gi](https://www.daz3d.com/dforce-karate-gi-for-genesis-8) (To Move)
