@@ -6,7 +6,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-sport>
 * [Pose](Sport-Pose)
 * [Fight](Sport-Fight)
 * [Environment](Sport-Environment)
-* [Defeated Dead Run](Sport-Defeated-Dead-Run)
+* [Defeated Dead Run](Sport-Defeated-Dead-Run) (To Move)
 * [Crowd](Sport-Crowd-Tifo)
 * [Clothes](Sport-Clothes)
 * [Basketball](Sport-Basketball)
