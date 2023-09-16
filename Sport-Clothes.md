@@ -19,7 +19,7 @@
 - [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
 * [Recreational for Genesis 8 Females](https://www.renderosity.com/marketplace/products/122271/recreational-for-genesis-8-females)
 * [Gym Wear Outfit for Genesis 8 Female(s)](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-female-s) 
-* [Active Lingerie](https://www.daz3d.com/active-lingerie-for-genesis-8-female-s) - https://www.daz3d.com/active-lingerie-performance-textures
+* [Active Lingerie](https://www.daz3d.com/active-lingerie-for-genesis-8-female-s) - [Texture](https://www.daz3d.com/active-lingerie-performance-textures)
 * [AJC I'm So Fitness Outfit](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
 ## Fight Box
 
