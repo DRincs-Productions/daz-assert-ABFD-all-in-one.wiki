@@ -20,3 +20,4 @@
 * [Gym Wear Outfit for Genesis 8 Female(s)](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-female-s) 
 * [Active Lingerie](https://www.daz3d.com/active-lingerie-for-genesis-8-female-s) - [Texture](https://www.daz3d.com/active-lingerie-performance-textures)
 * [AJC I'm So Fitness Outfit](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
+* [S3D Fitness Clothes for Genesis 8 Females](https://www.daz3d.com/s3d-fitness-clothes-for-genesis-8-females) - [Textures](https://www.daz3d.com/s3d-fitness-freak-textures-for-fitness-clothes)
