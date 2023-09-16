@@ -12,5 +12,5 @@
 * [UltraHD Iray HDRI With DOF - Outdoor Pack 4 - Playgrounds](https://www.daz3d.com/ultrahd-iray-hdri-with-dof--outdoor-pack-4--playgrounds)
 
 # Props
-* [Grunge Gym](https://www.daz3d.com/grunge-gym-props)
+* [Grunge Gym Props](https://www.daz3d.com/grunge-gym-props)
 * [Weight Workout](https://www.daz3d.com/weight-workout-props-and-poses-for-genesis-8)
