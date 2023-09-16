@@ -2,8 +2,8 @@
 * [Slide3D Real Sneakers III](https://www.daz3d.com/slide3d-real-sneakers-iii-for-genesis-3-and-8-females) (To Move)
 ## Male
 * [dForce Workout Outfit](https://www.daz3d.com/dforce-workout-outfit-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-workout-outfit-textures-for-genesis-8-males)
-- [Gym Wear Male](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-male-s)
-- [Work Out Male](https://www.sdebstore.com/products/workout-pack-g8m)
+* [Gym Wear Male](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-male-s)
+* [Work Out Male](https://www.sdebstore.com/products/workout-pack-g8m)
 ## Female
 * [AJC Im So Fitness](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
 * [COG Sports](https://www.daz3d.com/cog-sports-outfit-for-genesis-8-and-81-females)
