@@ -1,6 +1,8 @@
 - [Z Aerobics Step & Dumbbells](https://www.daz3d.com/z-aerobics-step--dumbbells-props-and-poses-for-genesis-3-and-8) - [Dumbbells](https://github.com/DRincs-Productions/daz-assert-sport/tree/main/data/Zeddicuss/Z%20Aerobics%20Step%20And%20Dumbells)
 - [Z Working Hard](https://www.daz3d.com/z-working-hard-dialable-and-one-click-expressions)
 - [DMs FITn SEXY](https://www.daz3d.com/dm-s-fit-n-sexy-poses-and-props)
+* [S3D Fitness Workout Poses](https://www.daz3d.com/s3d-fitness-workout-poses)
+
 
 ## Coach
 
