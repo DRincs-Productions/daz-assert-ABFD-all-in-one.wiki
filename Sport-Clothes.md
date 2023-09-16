@@ -1,6 +1,4 @@
 # Sport Clothes
-- [Gym Wear Male](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-male-s)
-- [Work Out Male](https://f95zone.to/threads/workout-pack-g8m.78113/)
 - [X-Fashion Uniform 03](https://www.daz3d.com/x-fashion-uniform-03-for-genesis-8-females)
 - [Zero One Everyday](https://www.daz3d.com/zero-one-everyday-for-genesis-8-females) & [add](https://www.daz3d.com/expressive-art-poses-and-zero-one-clothes-and-morphs-vol-1-for-genesis-8-and-81-females) & [add](https://www.daz3d.com/customize-vol-1-for-zero-one-everyday) & [add](https://www.daz3d.com/customize-vol-2-for-zero-one-everyday)
 - [dForce Gym Brat](https://www.daz3d.com/dforce-gym-brat-outfit-for-genesis-8-females)
@@ -18,6 +16,8 @@
 * [AJC I'm So Fitness Outfit](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
 ## Male
 * [dForce Workout Outfit](https://www.daz3d.com/dforce-workout-outfit-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-workout-outfit-textures-for-genesis-8-males)
+- [Gym Wear Male](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-male-s)
+- [Work Out Male](https://www.sdebstore.com/products/workout-pack-g8m)
 ## Female
 * [AJC Im So Fitness](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
 * [COG Sports](https://www.daz3d.com/cog-sports-outfit-for-genesis-8-and-81-females)
