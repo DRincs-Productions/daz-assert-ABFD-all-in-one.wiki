@@ -1,4 +1,4 @@
-
+# Sport Clothes
 - [AJC Im So Fitness](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
 - [dForce Workout Outfit](https://www.daz3d.com/dforce-workout-outfit-for-genesis-8-males) & [Texture](https://www.daz3d.com/dforce-workout-outfit-textures-for-genesis-8-males)
 - [COG Sports](https://www.daz3d.com/cog-sports-outfit-for-genesis-8-and-81-females)
@@ -19,9 +19,9 @@
 * [Gym Wear Outfit for Genesis 8 Female(s)](https://www.daz3d.com/gym-wear-outfit-for-genesis-8-female-s) 
 * [Active Lingerie](https://www.daz3d.com/active-lingerie-for-genesis-8-female-s) - https://www.daz3d.com/active-lingerie-performance-textures
 * [AJC I'm So Fitness Outfit](https://www.daz3d.com/ajc-im-so-fitness-outfit-for-genesis-8-females)
-
-
-## Fight
+## Male
+## Female
+## Fight Box
 
 * [dForce Tigress](https://www.daz3d.com/dforce-tigress-outfit-for-genesis-8-female)
 * [dForce Muay Thai Outfit](https://www.daz3d.com/dforce-muay-thai-outfit-for-genesis-8-females)
