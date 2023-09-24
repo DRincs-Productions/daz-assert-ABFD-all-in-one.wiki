@@ -3,3 +3,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-famous-chara
 ## List
 
 * [Death Stranding](CharacterFamous-Death-Stranding)
+* [Super Hero](CharacterFamous-Super-Hero)
