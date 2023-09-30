@@ -3,5 +3,8 @@
 * [Alistair HD for Genesis 8 Male](https://www.daz3d.com/alistair-hd-for-genesis-8-male)
 * [Kjaer 8](https://www.daz3d.com/kjaer-8) [HD](https://www.daz3d.com/kjaer-8-hd-add-on)
 
+# Asian
+* [Saber HD for Genesis 8.1 Female](https://www.daz3d.com/saber-hd-for-genesis-81-female)
+
 ## Black
 * [Darius 8 ](https://www.daz3d.com/darius-8)
