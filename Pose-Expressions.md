@@ -50,8 +50,6 @@
 
 ## Angry Rabbia
 
-## Angry Rabbia
-
 * [Z Fighting and Making Up](https://www.daz3d.com/z-fighting-and-making-up-pose-mega-set)
 * [Z Fiery Temper Pose](https://www.daz3d.com/z-fiery-temper-pose-mega-set)
 * [Z Spoiled Behavior](https://www.daz3d.com/z-spoiled-behavior-pose-mega-set)
