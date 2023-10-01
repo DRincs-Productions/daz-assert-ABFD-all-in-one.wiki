@@ -8,3 +8,6 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-genesis-8-9-
 * [Texture](CharacterTool-Texture)
 * [Tools](CharacterTool-Tools)
 * [Olther](CharacterTool-Olther)
+
+## Top seller
+[Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🤕🩼
