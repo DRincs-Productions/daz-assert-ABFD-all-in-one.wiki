@@ -11,6 +11,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-Frontline-em
 * [Short](Hair-Short)
 * [Dreadlocks Afro](Hair-Dreadlocks-Afro)
 * [Wet](Hair-Wet)
+* [Punk](Hair-Punk)
 
 ## Top seller
 
