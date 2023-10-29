@@ -11,3 +11,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-sport>
 * [Crowd](Sport-Crowd-Tifo)
 * [Clothes](Sport-Clothes)
 * [Basketball](Sport-Basketball)
+* [Bodybuilding](Sport-Bodybuilding)
