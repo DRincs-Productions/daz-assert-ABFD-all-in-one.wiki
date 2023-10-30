@@ -1,5 +1,4 @@
 # Pose
-* [Z Working Hard](https://www.daz3d.com/z-working-hard-dialable-and-one-click-expressions)
 * [DMs FITn SEXY](https://www.daz3d.com/dm-s-fit-n-sexy-poses-and-props)
 * [S3D Fitness Workout Poses](https://www.daz3d.com/s3d-fitness-workout-poses)
 
