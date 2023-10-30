@@ -12,3 +12,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-genesis-8-9-
 
 ## Top seller
 * [Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🤕🩼
+* [SuperMassive](https://www.renderosity.com/users/SuperMassive)
