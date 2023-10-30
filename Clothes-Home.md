@@ -24,3 +24,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 * [mal3Imagery](https://www.daz3d.com/mal3imagery)
 * [SuperMassive](https://www.renderosity.com/users/SuperMassive)
 * [adeilsonjc](https://www.daz3d.com/adeilsonjc)
+* [Romeo](https://www.daz3d.com/romeo)
