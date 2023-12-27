@@ -13,3 +13,4 @@
 * [BigTour Luggage](https://www.daz3d.com/bigtour-luggage-for-genesis-8-and-81-females)
 * [Suitcase Collection Vol I](https://www.daz3d.com/suitcase-collection-vol-i)
 * [Travel Baggage](https://www.daz3d.com/travel-baggage)
+* [dForce Slime and Goo](https://www.daz3d.com/dforce-slime-and-goo)
