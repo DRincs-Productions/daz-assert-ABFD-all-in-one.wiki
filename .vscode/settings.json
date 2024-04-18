@@ -1,5 +1,3 @@
 {
     "editor.formatOnSave": true,
-    // does fetch when he does Pull
-    "git.fetchOnPull": true,
 }
