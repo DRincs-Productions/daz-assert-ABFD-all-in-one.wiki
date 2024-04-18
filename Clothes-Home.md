@@ -1,4 +1,5 @@
 # Clothes
+
 This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 
 ## List
@@ -19,8 +20,8 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 * [Various](Clothes-Various)
 * [Wet](Clothes-Wet)
 
-
 ## Top seller
+
 * [mal3Imagery](https://www.daz3d.com/mal3imagery)
 * [SuperMassive](https://www.renderosity.com/users/SuperMassive)
 * [adeilsonjc](https://www.daz3d.com/adeilsonjc)
