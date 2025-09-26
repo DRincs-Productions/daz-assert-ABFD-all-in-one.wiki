@@ -8,6 +8,7 @@
 * [NG HD Navel Morphs](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female) - g9
 * Genesis 8 Female Body Morph Resource Kit [1](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit), [2](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-2), & [3](https://www.daz3d.com/genesis-8-female-body-morph-resource-kit-3) - g9
 * [NG HD Navel](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female) - g9
+* https://www.daz3d.com/genesis-9-essential-shapes-bundle
 
 
 ## Age
