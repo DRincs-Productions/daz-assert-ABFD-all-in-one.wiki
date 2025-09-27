@@ -24,6 +24,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Mousso](https://www.daz3d.com/mousso) (🔝)
 * [P3Design](https://www.daz3d.com/p3design) (🔝)
 * [maelwenn](https://www.daz3d.com/maelwenn) (🔝)
+* https://www.daz3d.com/daz-originals
 * [Faber Inc](https://www.daz3d.com/faber-inc)
 * [bluejaunte](https://www.daz3d.com/bluejaunte)
 * [Carboncrow](https://www.daz3d.com/carboncrow)
