@@ -41,3 +41,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [hameleon](https://www.renderosity.com/users/id:44747)
 * [Valery3D](https://www.daz3d.com/valery3d)
 * [Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🧌
+* https://www.daz3d.com/lexa-kiness
