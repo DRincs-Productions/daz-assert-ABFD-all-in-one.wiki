@@ -15,8 +15,8 @@
 
 * Zev0 Aging Face Details [Female(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-females) & [Male(s)](https://www.daz3d.com/aging-face-details-hd-for-genesis-3-and-8-males) - g9
 * Zev0 Growing Up [Female(s)](https://www.daz3d.com/growing-up-for-genesis-8-female-s)  & [Male(s)](https://www.daz3d.com/growing-up-for-genesis-8-male-s) - g9
-* [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females) - g9
-* [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s) - g9
+* [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females) - [g9](https://www.daz3d.com/growing-up-for-genesis-9)
+* [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s) - [g9](https://www.daz3d.com/aging-morphs-for-genesis-9)
 
 ## Breast
 
