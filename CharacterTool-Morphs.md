@@ -38,6 +38,10 @@
 ## Lips
 * [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81) - g9
 
+## Toon
+
+* [Toon Generations 9 Bundle](https://www.daz3d.com/toon-generations-9-bundle-for-genesis-9)
+
 ## Varius
 ### Zeddicuss
 
