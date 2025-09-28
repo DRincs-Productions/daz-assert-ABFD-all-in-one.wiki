@@ -24,7 +24,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Mousso](https://www.daz3d.com/mousso) (🔝)
 * [P3Design](https://www.daz3d.com/p3design) (🔝)
 * [maelwenn](https://www.daz3d.com/maelwenn) (🔝)
-* https://www.daz3d.com/daz-originals
+* [Daz Originals](https://www.daz3d.com/daz-originals)
 * [Faber Inc](https://www.daz3d.com/faber-inc)
 * [bluejaunte](https://www.daz3d.com/bluejaunte)
 * [Carboncrow](https://www.daz3d.com/carboncrow)
@@ -42,4 +42,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [hameleon](https://www.renderosity.com/users/id:44747)
 * [Valery3D](https://www.daz3d.com/valery3d)
 * [Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🧌
-* https://www.daz3d.com/lexa-kiness
+* [Lexa Kiness](https://www.daz3d.com/lexa-kiness)
