@@ -3,3 +3,4 @@
 * [X-Fashion Spring Leather](https://www.daz3d.com/x-fashion-spring-leather-outfit-for-genesis-8-females)
 * [AJC Pro Skate Outfit for Genesis 8 Females](https://www.daz3d.com/ajc-pro-skate-outfit-for-genesis-8-females)
 * [Gruesome Goth](https://www.daz3d.com/gruesome-goth-for-genesis-8-males) - [Texture](https://www.daz3d.com/gruesome-goth-rebel)
+* [dForce KuJ Denim and Leather Jacket Set](https://www.daz3d.com/dforce-kuj-denim-and-leather-jacket-set-for-genesis-9)
