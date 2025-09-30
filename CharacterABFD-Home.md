@@ -25,6 +25,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [P3Design](https://www.daz3d.com/p3design) (🔝)
 * [maelwenn](https://www.daz3d.com/maelwenn) (🔝)
 * [Daz Originals](https://www.daz3d.com/daz-originals)
+* [Soto](https://www.daz3d.com/soto)
 * [Faber Inc](https://www.daz3d.com/faber-inc)
 * [bluejaunte](https://www.daz3d.com/bluejaunte)
 * [Carboncrow](https://www.daz3d.com/carboncrow)
@@ -44,4 +45,3 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🧌
 * [Lexa Kiness](https://www.daz3d.com/lexa-kiness)
 * [FreshPixelDesigns](https://www.daz3d.com/freshpixeldesigns)
-* [Soto](https://www.daz3d.com/soto)
