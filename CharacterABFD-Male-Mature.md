@@ -2,3 +2,4 @@
 * [Edward 8](https://www.daz3d.com/edward-8)
 * [Dain 8](https://www.daz3d.com/dain-8) [HD Add-On](https://www.daz3d.com/dain-8-hd-add-on)
 * [Vladimir 8](https://www.daz3d.com/vladimir-8) [HD Add-On](https://www.daz3d.com/vladimir-8-hd-add-on)
+* [Dain 9 HD](https://www.daz3d.com/dain-9-hd)
