@@ -1,7 +1,7 @@
 * [Allegra HD](https://www.daz3d.com/allegra-hd-and-expressions-for-genesis-8-female)
 * [Lucia HD 8.1](https://www.daz3d.com/lucia-hd-for-genesis-81-female)
 * [P3D Paris HD for Genesis 8.1 Female](https://www.daz3d.com/p3d-paris-hd-for-genesis-81-female)
-* [Joanna HD for Genesis 8.1 Female](https://www.daz3d.com/joanna-hd-for-genesis-81-female)
+* [Joanna HD for Genesis 8.1 Female](https://www.daz3d.com/mw-joanna-hd-for-genesis-81-female)
 * [Nova HD for Genesis 8 Female](https://www.daz3d.com/nova-hd-for-genesis-8-female)
 * [Delaney for Genesis 8 Female](https://www.daz3d.com/delaney-for-genesis-8-female)
 * [Aurora for Aiko 8](https://www.daz3d.com/aurora-for-aiko-8)
