@@ -22,3 +22,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-Frontline-em
 * [Linday](https://www.daz3d.com/linday) (🔝)
 * [outoftouch](https://www.daz3d.com/outoftouch) (🔝 & realistic)
 * [matari3d](https://www.daz3d.com/matari3d)
+* [Soto](https://www.daz3d.com/soto)
