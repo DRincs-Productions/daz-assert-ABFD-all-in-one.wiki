@@ -18,22 +18,19 @@
 * [Zev0 Growing Up Faces](https://www.daz3d.com/growing-up-faces-for-genesis-3--8-females) - [g9](https://www.daz3d.com/growing-up-for-genesis-9)
 * [Zev0 Aging Morphs](https://www.daz3d.com/aging-morphs-bundle-for-genesis-8-female-s-and-male-s) - [g9](https://www.daz3d.com/aging-morphs-for-genesis-9)
 
-## Breast
+## Breast and Glute
 
 * [Soto Breast Utilities 2](https://www.daz3d.com/breast-utilities-2-for-genesis-8-and-81-females) - g9
 * [HS dForce Breast 2](https://www.daz3d.com/hs-dforce-hip-and-breast-v2-for-genesis-3-8-and-81-females) - g9       
 [![Tutorial](https://img.youtube.com/vi/Cbqn4ToEfbc/default.jpg)](https://www.nsfwyoutube.com/watchmore?v=Cbqn4ToEfbc)     
 [![Tutorial](https://img.youtube.com/vi/gT39ySVIvlM/default.jpg)](https://www.nsfwyoutube.com/watchmore?v=gT39ySVIvlM)
-
 * [Z Natural Form Breast Shapeand Squishes](https://www.daz3d.com/z-natural-form-breast-shape-and-squishes-mega-set-for-genesis-8-and-81-female) - g9
+* [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females) - g9
+* [P3D Breasts and Buttocks Morphs for Genesis 9 Feminine](https://www.daz3d.com/p3d-breasts-and-buttocks-morphs-for-genesis-9-feminine)
 
 ## Leg
 
 * [Z Glamorous Leg](https://www.daz3d.com/z-glamorous-leg-shapes-and-pose-mega-set) - g9
-
-## Glute
-
-* [Z Natural Glute Morphs and Pose](https://www.daz3d.com/z-natural-glute-morphs-and-pose-mega-set-for-genesis-8-and-81-females) - g9
 
 ## Lips
 * [Z Kissable Lip Shapes](https://www.daz3d.com/z-kissable-lip-shapes-and-expressions-for-genesis-81) - g9
