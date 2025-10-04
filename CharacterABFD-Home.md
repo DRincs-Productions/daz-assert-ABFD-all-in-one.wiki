@@ -30,7 +30,6 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [bluejaunte](https://www.daz3d.com/bluejaunte)
 * [Carboncrow](https://www.daz3d.com/carboncrow)
 * [Spows](https://www.daz3d.com/spows) (Mouster)
-* [SF-Design](https://www.daz3d.com/sfdesign) (teen)
 * [Darwins Mishap(s)](https://www.daz3d.com/darwins-mishaps) (Mouster)
 * [iSourceTextures](https://www.daz3d.com/isourcetextures)
 * [Guhzcoituz](https://www.renderhub.com/guhzcoituz) (FanArt)
