@@ -5,6 +5,7 @@
 * [Z Smoke and Cigars Props](https://www.daz3d.com/z-smoke-and-cigars-props-and-poses-for-genesis-8) 
 * [Smoking Paraphernalia Set](https://www.daz3d.com/smoking-paraphernalia-set)
 * [Z Smokers' Club Props](https://www.daz3d.com/z-smokers-club-props-poses-and-expressions-for-genesis-3-and-8)
+* [Z Having a Smoke Prop and Poses for Genesis 9](https://www.daz3d.com/z-having-a-smoke-prop-and-poses-for-genesis-9)
 
 ## Drunk
 * [Z Tipsy and Drunk Poses and Expressions](https://www.daz3d.com/z-tipsy-and-drunk-poses-and-expressions-for-genesis-3-and-8) - [Facial Expressions](/DRincs-Productions/daz-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Female/Morphs/Zeddicuss/Z%20Tipsy%20and%20Drunk)
