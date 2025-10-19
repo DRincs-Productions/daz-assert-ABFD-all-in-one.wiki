@@ -5,3 +5,4 @@
 * Sexy Bikini GF8 [2](https://www.cgbytes.com/store/sku/63099_Sexy-Bikini-2-For-G8F) - [4](http://www.renderotica.com/store/sku/63822_Sexy-Bikini-4-For-G8F) & [Sexiness](http://www.renderhub.com/calico/sexiness-for-sexy-bikini-4) - GF9
 * [dForce SU Bikini Set for Genesis 9, 8.1, and 8](https://www.daz3d.com/dforce-su-bikini-set-for-genesis-9-81-and-8)
 * [dForce Day Date Outfit for Genesis 8 and 8.1F](https://www.renderosity.com/marketplace/products/159620/dforce-day-date-outfit-for-genesis-8-and-81f)
+* [X-Fashion Good Vibes Bikini](https://www.daz3d.com/x-fashion-good-vibes-bikini-for-genesis-9)
