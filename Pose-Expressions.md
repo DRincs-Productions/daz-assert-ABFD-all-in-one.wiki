@@ -8,6 +8,10 @@
 * Big Expressive 8.1 for Genesis [Female](https://www.daz3d.com/big-expressive-81-for-genesis-81-female) & [Male](https://www.daz3d.com/big-expressive-81-for-genesis-81-male)
 * [PTF Loves Me - Loves Me Not Expressions for Genesis 8.1 Female](https://www.daz3d.com/ptf-loves-me--loves-me-not-expressions-for-genesis-81-female)
 
+---
+
+* P3D 100 Natural Expressions [1](https://www.daz3d.com/p3d-100-natural-expressions-mega-pack-for-genesis-9) & [2](https://www.daz3d.com/p3d-100-natural-expressions-mega-pack-2-for-genesis-9)
+
 # Age
 
 ## Teen
