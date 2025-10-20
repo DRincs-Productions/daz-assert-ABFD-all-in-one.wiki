@@ -23,6 +23,7 @@
 * [Every Day Emotions](https://www.daz3d.com/every-day-emotions-for-genesis-81-female)
 * [True Feelings Expressions](https://www.daz3d.com/true-feelings-expressions-for-genesis-81-females)
 * [Modern Man](https://www.daz3d.com/modern-man--expressions-for-genesis-8-male-and-diego-8)
+* [JW The Cool Boy Expressions for Lucas 9](https://www.daz3d.com/jw-the-cool-boy-expressions-for-lucas-9)
 
 ## Mature Milf Dad
 
