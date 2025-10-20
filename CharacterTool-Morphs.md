@@ -11,6 +11,7 @@
 * [Genesis 9 Essential Shapes Bundle](https://www.daz3d.com/genesis-9-essential-shapes-bundle)
 * [Shape Shift for Genesis 9](https://www.daz3d.com/shape-shift-for-genesis-9)
 * [HD Nipples and Navels for Genesis 9 Feminine](https://www.daz3d.com/hd-nipples-and-navels-for-genesis-9-feminine) & [2](https://www.daz3d.com/hd-nipples-pack-2-for-genesis-9)
+* [HD Essentials Nipples and Navels for Genesis 9](https://www.daz3d.com/hd-essentials-nipples-and-navels-for-genesis-9)
 
 ## Age
 
