@@ -10,7 +10,7 @@
 * [NG HD Navel](https://www.daz3d.com/ng-hd-navel-morphs-for-genesis-8-and-81-female) - g9
 * [Genesis 9 Essential Shapes Bundle](https://www.daz3d.com/genesis-9-essential-shapes-bundle)
 * [Shape Shift for Genesis 9](https://www.daz3d.com/shape-shift-for-genesis-9)
-* [HD Nipples and Navels for Genesis 9 Feminine](https://www.daz3d.com/hd-nipples-and-navels-for-genesis-9-feminine) & 2
+* [HD Nipples and Navels for Genesis 9 Feminine](https://www.daz3d.com/hd-nipples-and-navels-for-genesis-9-feminine) & HD Nipples Pack 2 for Genesis 9
 
 ## Age
 
