@@ -27,3 +27,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 * [adeilsonjc](https://www.daz3d.com/adeilsonjc)
 * [Romeo](https://www.daz3d.com/romeo)
 * [ShanasSoulmate](https://www.renderosity.com/marketplace/vendors/ShanasSoulmate)
+* [lilflame](https://www.renderosity.com/marketplace/vendors/lilflame)
