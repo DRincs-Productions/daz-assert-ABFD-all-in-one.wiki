@@ -9,6 +9,7 @@
 * [Tara 2 HD for Victoria 7 & Victoria 8](https://www.daz3d.com/tara-2-hd-for-victoria-7-victoria-8)
 * [Gertha for G8 and G8.1 Females](https://www.renderosity.com/marketplace/products/151256)
 * [Freja 8](https://www.daz3d.com/freja-8) [HD](https://www.daz3d.com/freja-8-hd-add-on)
+* [P3D Amber HD for Genesis 9](https://www.daz3d.com/p3d-amber-hd-for-genesis-9)
 
 ## Nerd
 * [Brooke 8.1](https://www.daz3d.com/brooke-8-1)
