@@ -8,3 +8,4 @@
 - [Iray WetFX 2](https://www.daz3d.com/iray-wetfx-2) - g9
 - [Ultimate Skin Moisture 2 PRO](https://www.renderotica.com/store/sku/66868_Ultimate-Skin-Moisture-2-PRO-CORE-G8-8-1-9-F-M) - [FREE Update](https://www.renderotica.com/store/sku/67140_USM-2-PRO-February-2023-FREE-Update!)- [Soaking Wet Fades](https://www.renderotica.com/store/sku/66974_USM-2-PRO-Soaking-Wet-Fades-ADD-ON-G8-8-1-9-F-M)
 - [Tanlines for Genesis 8.1 Female(s)](https://www.renderosity.com/marketplace/products/150601/tanlines-for-genesis-8-1-female-s-) -g9
+- [Tan Lines for G9F and G9M](https://www.renderotica.com/store/sku/67439_Tan-Lines-for-G9F-and-G9M)
