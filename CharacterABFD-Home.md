@@ -45,3 +45,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Esid](https://www.daz3d.com/esid) & [FenixPhoenix](https://www.daz3d.com/fenixphoenix) 🧌
 * [Lexa Kiness](https://www.daz3d.com/lexa-kiness)
 * [FreshPixelDesigns](https://www.daz3d.com/freshpixeldesigns)
+* [Chrryt](https://www.daz3d.com/chrryt)
