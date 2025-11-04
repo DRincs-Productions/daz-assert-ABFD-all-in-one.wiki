@@ -8,6 +8,7 @@
 * [MSO Lacey HD for Genesis 8.1 Female](https://www.daz3d.com/mso-lacey-hd-for-genesis-81-female)
 * [MSO Ivory HD for Genesis 9 Feminine](https://www.daz3d.com/mso-ivory-hd-for-genesis-9-feminine)
 * [P3D Ursula HD for Genesis 9](https://www.daz3d.com/p3d-ursula-hd-for-genesis-9)
+* [MSO Wendy HD for Genesis 9 Feminine](https://www.daz3d.com/mso-wendy-hd-for-genesis-9-feminine)
 
 
 ## Red
