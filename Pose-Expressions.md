@@ -25,6 +25,7 @@
 * [True Feelings Expressions](https://www.daz3d.com/true-feelings-expressions-for-genesis-81-females)
 * [Modern Man](https://www.daz3d.com/modern-man--expressions-for-genesis-8-male-and-diego-8)
 * [JW The Cool Boy Expressions for Lucas 9](https://www.daz3d.com/jw-the-cool-boy-expressions-for-lucas-9)
+* [Z Cute and Playful](https://www.daz3d.com/z-cute-and-playful-expressions-for-genesis-9)
 
 ## Mature Milf Dad
 
