@@ -46,6 +46,7 @@
 
 * [Z Utility Simply Bored Poses](https://www.daz3d.com/z-utility-simply-bored-poses-and-expressions-for-genesis-3-and-8)
 * [Z Tired and Exhausted Utility](https://www.daz3d.com/z-tired-and-exhausted-utility-pose-collection-for-genesis-8-and-81)
+* [Z Tired Sleeping Waking Expressions for Genesis 9](https://www.daz3d.com/z-tired-sleeping-waking-expressions-for-genesis-9)
 
 # Hot Flirt DM
 
