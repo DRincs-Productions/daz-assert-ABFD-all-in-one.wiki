@@ -11,6 +11,7 @@
 ---
 
 * P3D 100 Natural Expressions [1](https://www.daz3d.com/p3d-100-natural-expressions-mega-pack-for-genesis-9) & [2](https://www.daz3d.com/p3d-100-natural-expressions-mega-pack-2-for-genesis-9)
+* Z Basic Emotions [1](https://www.daz3d.com/z-basic-emotions-mix-and-match-expressions-for-genesis-9) [2](https://www.daz3d.com/z-basic-emotions-2-expressions-for-genesis-9) [3](https://www.daz3d.com/z-basic-emotions-3-expressions-for-genesis-9)
 
 # Age
 
