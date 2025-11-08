@@ -105,6 +105,7 @@
 * [Z Muscleman](https://www.daz3d.com/z-muscleman--poses-and-expressions-for-genesis-8-male-and-the-brute-8)
 * [Viking Warrior Expressive](https://www.daz3d.com/viking-warrior-expressive-for-freja-8-and-genesis-8-female)
 * [Strong Man - Expressions for Genesis 8 Male and The Brute 8](https://www.daz3d.com/strong-man--expressions-for-genesis-8-male-and-the-brute-8)
+* [JW War Man Expressions](https://www.daz3d.com/jw-war-man-expressions-for-dain-9)
 
 ## Rich
 
