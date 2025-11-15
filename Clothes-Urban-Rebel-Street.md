@@ -5,3 +5,4 @@
 * [Gruesome Goth](https://www.daz3d.com/gruesome-goth-for-genesis-8-males) - [Texture](https://www.daz3d.com/gruesome-goth-rebel)
 * [dForce KuJ Denim and Leather Jacket Set](https://www.daz3d.com/dforce-kuj-denim-and-leather-jacket-set-for-genesis-9)
 * [dForce X-BIT Motocycle Jacket Tops](https://www.daz3d.com/dforce-x-bit-motocycle-jacket-tops-for-genesis-9)
+* [dForce HnC24 Sleeveless Shirt Outfits](https://www.daz3d.com/dforce-hnc24-sleeveless-shirt-outfits-for-genesis-9)
