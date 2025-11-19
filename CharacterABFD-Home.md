@@ -29,16 +29,10 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Kayleyss](https://www.daz3d.com/kayleyss)
 * [Faber Inc](https://www.daz3d.com/faber-inc)
 * [bluejaunte](https://www.daz3d.com/bluejaunte)
-* [Carboncrow](https://www.daz3d.com/carboncrow)
 * [Spows](https://www.daz3d.com/spows) (Mouster)
-* [Darwins Mishap(s)](https://www.daz3d.com/darwins-mishaps) (Mouster)
 * [iSourceTextures](https://www.daz3d.com/isourcetextures)
-* [Guhzcoituz](https://www.renderhub.com/guhzcoituz) (FanArt)
-* [DazWraps](https://www.deviantart.com/dazwraps) (FanArt)
 * [maelwenn](https://www.daz3d.com/maelwenn)
-* [Fred Winkler Art](https://www.daz3d.com/fred-winkler-art)
 * [Kooki99](https://www.daz3d.com/kooki99) (🔝 Morph & ♂️)
-* [Kayleyss](https://www.daz3d.com/kayleyss)
 * [matari3d](https://www.daz3d.com/matari3d)
 * [hameleon](https://www.renderosity.com/users/id:44747)
 * [Valery3D](https://www.daz3d.com/valery3d)
@@ -46,3 +40,9 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Lexa Kiness](https://www.daz3d.com/lexa-kiness)
 * [FreshPixelDesigns](https://www.daz3d.com/freshpixeldesigns)
 * [Chrryt](https://www.daz3d.com/chrryt)
+
+### Famus
+
+
+* [Guhzcoituz](https://render-state.to/?s=Guhzcoituz)
+* [DazWraps](https://www.deviantart.com/dazwraps)
