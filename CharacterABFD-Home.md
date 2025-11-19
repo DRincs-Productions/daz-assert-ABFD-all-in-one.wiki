@@ -40,6 +40,7 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-character-AB
 * [Lexa Kiness](https://www.daz3d.com/lexa-kiness)
 * [FreshPixelDesigns](https://www.daz3d.com/freshpixeldesigns)
 * [Chrryt](https://www.daz3d.com/chrryt)
+* [Virtual_World](https://www.daz3d.com/virtualworld)
 
 ### Famus
 
