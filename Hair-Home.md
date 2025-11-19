@@ -16,11 +16,11 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-Frontline-em
 
 ## Top seller
 
-* [AprilYSH](https://www.daz3d.com/aprilysh) (🔝 & light)
-* [Biscuits](https://www.daz3d.com/biscuits) (hedgehogs)
-* [goldtassel](https://www.daz3d.com/goldtassel) (light)
-* [Linday](https://www.daz3d.com/linday) (🔝)
-* [outoftouch](https://www.daz3d.com/outoftouch) (🔝 & realistic)
+* [AprilYSH](https://www.daz3d.com/aprilysh)
+* [Biscuits](https://www.daz3d.com/biscuits)
+* [goldtassel](https://www.daz3d.com/goldtassel)
+* [Linday](https://www.daz3d.com/linday)
+* [outoftouch](https://www.daz3d.com/outoftouch)
 * [matari3d](https://www.daz3d.com/matari3d)
 * [Soto](https://www.daz3d.com/soto)
 * [Hair Studio](https://www.daz3d.com/hair-studio)
