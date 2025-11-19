@@ -29,3 +29,4 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 * [ShanasSoulmate](https://www.renderosity.com/marketplace/vendors/ShanasSoulmate)
 * [lilflame](https://www.renderosity.com/marketplace/vendors/lilflame) & [Lilflame](https://www.daz3d.com/lilflame)
 * [outoftouch](https://www.daz3d.com/outoftouch)
+* [Sue Yee](https://www.daz3d.com/sue-yee)
