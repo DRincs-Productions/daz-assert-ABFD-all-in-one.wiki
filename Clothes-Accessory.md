@@ -55,3 +55,7 @@
 * KuJ Kawaii Fashion Socks and Shoes Collection [1](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females) & [2](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females)
 * [Stockings & Socks Fashion](https://www.daz3d.com/stockings-and-socks-fashion-for-genesis-8-female)
 * [Lali's Nylon Bundle 3 in 1](https://www.daz3d.com/lalis-nylon-bundle-3-in-1)
+
+## Watch
+
+* [Sports Watch for Genesis 3,8, and 9](https://3dshards.com/product/elegant-watch-for-genesis-38-and-9/)
