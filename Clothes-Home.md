@@ -23,11 +23,15 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 ## Top seller
 
 * [mal3Imagery](https://www.daz3d.com/mal3imagery)
-* [SuperMassive](https://www.renderosity.com/users/SuperMassive)
+* [SuperMassive](https://www.renderosity.com/marketplace/vendors/SuperMassive?sb=newest&figures=71&departments=1076765&results_per_page=60)
 * [adeilsonjc](https://www.daz3d.com/adeilsonjc)
 * [Romeo](https://www.daz3d.com/romeo)
-* [ShanasSoulmate](https://www.renderosity.com/marketplace/vendors/ShanasSoulmate)
-* [lilflame](https://www.renderosity.com/marketplace/vendors/lilflame) & [Lilflame](https://www.daz3d.com/lilflame)
+* [ShanasSoulmate](https://www.renderosity.com/marketplace/vendors/ShanasSoulmate?sb=newest&figures=71&departments=1076765&results_per_page=60)
+* [lilflame](https://www.renderosity.com/marketplace/vendors/lilflame?sb=newest&figures=71&departments=1076765&results_per_page=60) & [Lilflame](https://www.daz3d.com/lilflame)
 * [outoftouch](https://www.daz3d.com/outoftouch)
 * [Sue Yee](https://www.daz3d.com/sue-yee)
 * [IH Kang](https://www.daz3d.com/ih-kang)
+* [fefecoolyellow](https://www.daz3d.com/fefecoolyellow)
+* [xtrart-3d](https://www.daz3d.com/xtrart3d)
+* [Nikisatez](https://www.daz3d.com/nikisatez)
+* [Dreamcatcher](https://www.daz3d.com/dreamcatcher)
