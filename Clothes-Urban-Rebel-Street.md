@@ -8,3 +8,4 @@
 * [dForce HnC24 Sleeveless Shirt Outfits](https://www.daz3d.com/dforce-hnc24-sleeveless-shirt-outfits-for-genesis-9)
 * [Emo Skate Punk](https://www.daz3d.com/dforce-skate-punk-with-skateboard-for-genesis-8-females) - [Textures](https://www.daz3d.com/dforce-skate-punk-with-skateboard-textures)
 * [Gothy Punk For Teen Raven ](https://www.daz3d.com/gothy-punk-for-teen-raven-8-and-genesis-8-females)
+* [dForce Leather Assassin Outfit](https://www.daz3d.com/dforce-leather-assassin-outfit-for-genesis-9-81-and-8-female)
