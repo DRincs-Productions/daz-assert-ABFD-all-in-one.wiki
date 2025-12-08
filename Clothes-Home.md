@@ -14,7 +14,6 @@ This is a wiki of <https://github.com/DRincs-Productions/daz-assert-clothes>
 * [Night Party Disco Bar Clothes](Clothes-Night-Party-Disco-Bar-Clothes)
 * [Pajamas](Clothes-Pajamas)
 * [Office](Clothes-Office)
-* [Punk Emo](Clothes-Punk-Emo)
 * [Teen](Clothes-Teen)
 * [Urban Rebel Street](Clothes-Urban-Rebel-Street)
 * [Various](Clothes-Various)
