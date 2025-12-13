@@ -61,6 +61,7 @@
 * [Z Fighting and Making Up](https://www.daz3d.com/z-fighting-and-making-up-pose-mega-set)
 * [Z Fiery Temper Pose](https://www.daz3d.com/z-fiery-temper-pose-mega-set)
 * [Z Spoiled Behavior](https://www.daz3d.com/z-spoiled-behavior-pose-mega-set)
+* [Z Battle Ready](https://www.daz3d.com/z-battle-ready-expressions-for-genesis-9)
 
 ## Crying Laughing Sad
 
