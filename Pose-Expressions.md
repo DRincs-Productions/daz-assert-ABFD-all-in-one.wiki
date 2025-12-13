@@ -41,6 +41,7 @@
 * [Z Talking and Explaining](https://www.daz3d.com/z-talking-and-explaining-pose-mega-set)
 * [Z Conversation Mix and Match Expressions](https://www.daz3d.com/z-conversation-mix-and-match-expressions-for-genesis-81) - [Facial Expressions](https://github.com/DRincs-Productions/ABFD-assert-posing/tree/main/data/DAZ%203D/Genesis%208/Female%208_1/Morphs/Zeddicuss/Z%20Conversation%20Expressions)
 * [Z Conversation and Disagreement](https://www.daz3d.com/z-conversation-and-disagreement-pose-mega-set-for-genesis-8-and-81)
+* [Z Talk To Me Mix and Match](https://www.daz3d.com/z-talk-to-me-mix-and-match-expressions-for-genesis-9)
 
 # Bored
 
