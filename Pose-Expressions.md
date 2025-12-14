@@ -102,6 +102,7 @@
 * [Z Devilish Smiles](https://www.daz3d.com/z-devilish-smiles-and-expressions-for-genesis-3-and-8)
 * [Faces of Our Hero](https://www.daz3d.com/faces-of-our-hero--expressions-for-genesis-8-male-and-nix-8)
 * [Z So Suave Expressions for Silas 8](https://www.daz3d.com/z-so-suave-expressions-for-silas-8)
+* [Z Bad Girl Expressions for Genesis 9](https://www.daz3d.com/z-bad-girl-expressions-for-genesis-9)
 
 ## Strong Muscle
 
