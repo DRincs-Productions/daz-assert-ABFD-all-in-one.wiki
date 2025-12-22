@@ -11,3 +11,4 @@
 * [dForce Bunny Outfit for Sakura 8](https://www.daz3d.com/dforce-bunny-outfit-for-sakura-8)
 * [FG College Outfit for Genesis 8 Female(s)](https://www.daz3d.com/fg-college-outfit-for-genesis-8-female-s)
 * AJC College Times Outfit for Genesis 8 and 8.1 [Males](https://www.daz3d.com/ajc-college-times-outfit-for-genesis-8-and-81-males) & [Female](https://www.daz3d.com/ajc-college-times-outfit-for-genesis-8-females)
+* [dForce SU School Style](https://www.daz3d.com/dforce-su-school-style-set-for-genesis-9-81-and-8-female)
