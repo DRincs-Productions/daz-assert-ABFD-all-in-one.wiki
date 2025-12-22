@@ -54,6 +54,7 @@
 * [Z Mix and Match Subtle](https://www.daz3d.com/z-mix-and-match-subtle-faces-for-genesis-8)
 * Z Kissable Lip Shapes
 * [Z Love Desire Longing Expressions for Genesis 9](https://www.daz3d.com/z-love-desire-longing-expressions-for-genesis-9)
+* [Z Love Desire Longing](https://www.daz3d.com/z-love-desire-longing-expressions-for-genesis-9)
 
 # Emotions
 
