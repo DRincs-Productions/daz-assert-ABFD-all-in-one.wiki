@@ -34,7 +34,8 @@
 * [Luxury Watches for Genesis 8 Male(s)](https://www.daz3d.com/luxury-watches-for-genesis-8-male-s)
 * [EA 555 Rings for Genesis 8 and 8.1 Females](https://www.renderosity.com/marketplace/products/150411/ea-555-rings-for-genesis-8-and-81-females)
 * [Sparkling Jewelry for Genesis 8 and 8.1 Females](https://www.daz3d.com/sparkling-jewelry-for-genesis-8-and-81-females)
-* [Mirana High Heels](https://www.daz3d.com/mirana-high-heels-for-genesis-8-and-9) 
+* [Mirana High Heels](https://www.daz3d.com/mirana-high-heels-for-genesis-8-and-9)
+* [M3D Stone Jewelry Earring Pack](https://www.daz3d.com/m3d-stone-jewelry-earring-pack-for-genesis-9)
 
 
 ## Sneakers
