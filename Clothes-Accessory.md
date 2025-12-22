@@ -50,6 +50,7 @@
 * [Nike Air Force 1 Sneakers G8/8.1F & G9](https://www.renderhub.com/mxni/nike-air-force-1-sneakers-g8f-g9)
 * [Classic Sneakers with Socks](https://www.renderosity.com/marketplace/products/163732/classic-sneakers-with-socks-for-g8m-g8f-and-g9)
 * [Mule Sneakers for Genesis](https://www.daz3d.com/mule-sneakers-for-genesis-9-8-and-81)
+* [High Ankle Sneakers](https://www.daz3d.com/high-ankle-sneakers-for-genesis-9-8-and-81)
 
 ## Socks
 * KuJ Kawaii Fashion Socks and Shoes Collection [1](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females) & [2](https://www.daz3d.com/kuj-kawaii-fashion-socks-and-shoes-collection-ii-for-genesis-8-and-81-females)
