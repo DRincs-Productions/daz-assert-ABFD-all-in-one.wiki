@@ -26,3 +26,4 @@
 * [dForce SU Athletics Outfit](https://www.daz3d.com/dforce-su-athletics-outfit-for-genesis-9-81-and-8-female)
 * [dForce SU Yoga Clothes](https://www.daz3d.com/dforce-su-yoga-clothes-for-genesis-9-81-and-8-female)
 * [AJC Energy Sportswear](https://www.daz3d.com/ajc-energy-sportswear-outfit-for-genesis-9)
+* [dForce High Sport Leggings](https://www.renderosity.com/marketplace/products/169807/dforce-high-sport-leggings-genesis-8-81f-and-g9) & [Vision](https://www.renderosity.com/marketplace/products/169809/vision-for-dforce-high-sport-leggings-genesis-8-81f-and-g9) 
