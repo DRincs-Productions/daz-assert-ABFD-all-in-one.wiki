@@ -22,7 +22,7 @@
 
 ## Breast and Glute
 
-* [Soto Breast Utilities 2](https://www.daz3d.com/breast-utilities-2-for-genesis-8-and-81-females) - g9
+* [Soto Breast Utilities 2](https://www.daz3d.com/breast-utilities-2-for-genesis-8-and-81-females) - [g9](https://www.daz3d.com/breast-utilities-2-for-genesis-9--pbrskin-pro)
 * [HS dForce Breast 2](https://www.daz3d.com/hs-dforce-hip-and-breast-v2-for-genesis-3-8-and-81-females) - g9       
 [![Tutorial](https://img.youtube.com/vi/Cbqn4ToEfbc/default.jpg)](https://www.nsfwyoutube.com/watchmore?v=Cbqn4ToEfbc)     
 [![Tutorial](https://img.youtube.com/vi/gT39ySVIvlM/default.jpg)](https://www.nsfwyoutube.com/watchmore?v=gT39ySVIvlM)
