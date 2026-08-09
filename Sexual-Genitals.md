@@ -9,3 +9,4 @@
 
 # Pubic Hair
 * [30 Pubic Hair For G8 Female](https://www.renderotica.com/store/sku/57843_30-Pubic-Hair-For-G8-Female)
+* [Realistic Strips G9F](https://www.renderosity.com/marketplace/products/157522) & [2](https://www.renderosity.com/marketplace/products/159410)
