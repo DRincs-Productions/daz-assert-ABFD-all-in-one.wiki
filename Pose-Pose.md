@@ -207,6 +207,7 @@
 * [Z Ultimate Standing Pose Collection](https://www.daz3d.com/z-ultimate-standing-pose-collection-for-genesis-8-and-81-female)
 * [Z Everyday Standing Pose Mega Set](https://www.daz3d.com/z-everyday-standing-pose-mega-set-for-genesis-8-and-81-female)
 * [Z Petite Belle](https://www.daz3d.com/z-petite-belle-shape-and-pose-mega-set-for-genesis-8-and-81-females)
+* [Z Universal Standing](https://www.daz3d.com/z-universal-standing-pose-collection-for-genesis-9-and-8-female)
 
 ## Everyday
 
