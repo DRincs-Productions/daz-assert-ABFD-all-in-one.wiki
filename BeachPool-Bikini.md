@@ -6,3 +6,4 @@
 * [dForce SU Bikini Set for Genesis 9, 8.1, and 8](https://www.daz3d.com/dforce-su-bikini-set-for-genesis-9-81-and-8)
 * [dForce Day Date Outfit for Genesis 8 and 8.1F](https://www.renderosity.com/marketplace/products/159620/dforce-day-date-outfit-for-genesis-8-and-81f)
 * [X-Fashion Good Vibes Bikini](https://www.daz3d.com/x-fashion-good-vibes-bikini-for-genesis-9)
+* [dForce Lacy Bloom Outfit For G9](https://www.daz3d.com/ah-dforce-lacy-bloom-outfit-for-genesis-9-8-and-81-female)
